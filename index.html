@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <!-- Indispensable pour le responsive : la page s'adapte à la largeur de l'écran -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+   <script>document.documentElement.classList.add("js");</script>
+    <title>Portfolio — Samuel SIE SIB | Informatique, systèmes et développement web</title>
+  <meta name="description" content="Portfolio de Samuel SIE SIB, étudiant en informatique : systèmes, réseaux, bases de données et création d’Auto Pieces Search, une marketplace automobile non encore publiée.">
+    <!-- Aperçu quand le lien est partagé (WhatsApp, LinkedIn, Facebook...) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Portfolio — Samuel SIE SIB">
+  <meta property="og:description" content="Informatique, systèmes, réseaux et projets web, dont Auto Pieces Search (projet non encore publié).">
+  <meta name="twitter:card" content="summary">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Feuille de style (étape 3) -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Script chargé à la fin avec "defer" : il s'exécute une fois la page lue (étape 5) -->
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- ============ ÉCRAN DE CHARGEMENT (compteur 0 → 100) ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <span class="loader__count" id="loaderCount">00</span>
+  </div>
+
+  <!-- ============ NAVBAR STICKY ============ -->
+  <header class="navbar" id="navbar">
+        <a href="#accueil" class="navbar__logo">SIB SIE SAMUEL <span class="navbar__tag">Portfolio</span></a>
+
+    <!-- Menu : visible sur ordinateur, replié derrière le bouton burger sur mobile -->
+    <nav class="navbar__menu" id="navMenu" aria-label="Navigation principale">
+      <a href="#accueil" class="navbar__link"><span>01</span> Accueil</a>
+      <a href="#apropos" class="navbar__link"><span>02</span> À propos</a>
+      <a href="#parcours" class="navbar__link"><span>03</span> Parcours</a>
+      <a href="#competences" class="navbar__link"><span>04</span> Compétences</a>
+      <a href="#experiences" class="navbar__link"><span>05</span> Expériences</a>
+      <a href="#projet" class="navbar__link"><span>06</span> Projet</a>
+      <a href="mailto:sibsamuel112@gmail.com?subject=Contact%20depuis%20mon%20portfolio" class="navbar__link"><span>07</span> Contact</a>
+    </nav>
+
+    <button class="navbar__burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- ============ 1. HERO + PHOTO ============ -->
+        <section class="hero" id="accueil">
+      <!-- Grand mot "Portfolio" en filigrane derrière le contenu -->
+      <span class="hero__watermark" aria-hidden="true">Portfolio</span>
+
+      <div class="hero__text">
+        <p class="hero__badge">Portfolio 2026</p>
+        <p class="hero__hello">Bonjour, je suis</p>
+        
+        <h1 class="hero__title">SIB SIE SAMUEL</h1>
+        <p class="hero__role">Étudiant en Licence 3 Science Informatique</p>
+                <p class="hero__lead">Je m'intéresse à l'administration Linux, aux systèmes, aux réseaux et à la gestion de bases de données (SQL), et je mets ces compétences en pratique à travers des projets et du bénévolat.</p>
+        <div class="hero__actions">
+          <a href="#projet" class="btn btn--primary">Voir mon projet</a>
+          <a href="mailto:sibsamuel112@gmail.com?subject=Contact%20depuis%20mon%20portfolio&amp;body=Bonjour%20Samuel%2C%0A%0AJe%20te%20contacte%20au%20sujet%20de%20ton%20portfolio." class="btn btn--ghost">Me contacter</a>
+          <a href="assets/cv-samuel-sib-sie.pdf" class="btn btn--ghost" download>Télécharger mon CV</a>
+        </div>
+      </div>
+      
+
+      <div class="hero__photo">
+        <!-- Ta photo : assets/images/samuel.jpg -->
+        <img src="assets/images/samuel.jpg" alt="Portrait de SIB SIE SAMUEL" width="800" height="800">
+      </div>
+    </section>
+
+    <!-- ============ 2. À PROPOS ============ -->
+    <section class="section about" id="apropos">
+      <h2 class="section__title">À propos</h2>
+
+      <div class="about__grid">
+        <div class="about__photo">
+          <img src="assets/images/samuel.jpg" alt="SIB SIE SAMUEL" width="800" height="800" loading="lazy">
+        </div>
+
+        <div class="about__content">
+                   <p>Étudiant en Licence 3 Science Informatique, j'ai construit une base solide en mathématiques et en informatique avant de me spécialiser. Ma force : une très bonne maîtrise de l'administration Linux et de l'administration système et réseau, complétée par des compétences en SQL pour la gestion de bases de données.</p>
+          <p>Je suis rigoureux, curieux et à l'aise pour apprendre sur le terrain, comme le montrent mes deux expériences de bénévolat à la gestion de sites web.</p>
+
+          <!-- Chiffres : le JavaScript les fera défiler de 0 jusqu'à data-count -->
+          <ul class="stats">
+            <li><strong data-count="3">0</strong><span>certifications</span></li>
+            <li><strong data-count="2">0</strong><span>expériences de bénévolat</span></li>
+            <li><strong data-count="2">0</strong><span>années de tronc commun</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. PARCOURS & CERTIFICATIONS ============ -->
+    <section class="section" id="parcours">
+      <h2 class="section__title">Parcours &amp; certifications</h2>
+
+      <!-- Parcours scolaire : une vraie suite chronologique -->
+      <ol class="timeline">
+        <li class="timeline__item">
+          <h3>Baccalauréat série D</h3>
+          <p>Base scientifique : mathématiques, sciences physiques et sciences de la vie.</p>
+        </li>
+        <li class="timeline__item">
+          <h3>Licence 1 et Licence 2</h3>
+          <p>Tronc commun Mathématiques-Informatique. Cycle terminé.</p>
+        </li>
+        <li class="timeline__item timeline__item--current">
+          <h3>Licence 3 Science Informatique</h3>
+          <p>Spécialisation en Science Informatique. En cours.</p>
+        </li>
+      </ol>
+
+      <!-- Certifications : carrousel avec flèches (étape 5) -->
+      <div class="carousel" id="certCarousel">
+        <div class="carousel__header">
+          <h3>Certifications</h3>
+          <div class="carousel__controls">
+            <button class="carousel__btn" id="certPrev" aria-label="Certification précédente">&lsaquo;</button>
+            <span class="carousel__index" id="certIndex">1 / 3</span>
+            <button class="carousel__btn" id="certNext" aria-label="Certification suivante">&rsaquo;</button>
+          </div>
+        </div>
+
+        <div class="carousel__track" id="certTrack">
+          <article class="cert-card">
+            <button type="button" class="cert-card__img" data-full="assets/images/matlab-certification-1.jpg" aria-label="Agrandir le certificat MATLAB : apprentissage du langage">
+              <img src="assets/images/matlab-certification-1.jpg" alt="Certificat MATLAB : apprentissage du langage" loading="lazy">
+            </button>
+            <h4>MATLAB : apprentissage du langage</h4>
+            <p>Certification pour apprendre le langage MATLAB.</p>
+          </article>
+          <article class="cert-card">
+            <button type="button" class="cert-card__img" data-full="assets/images/matlab-certification-2.jpg" aria-label="Agrandir le certificat MATLAB : calcul scientifique et signaux">
+              <img src="assets/images/matlab-certification-2.jpg" alt="Certificat MATLAB : calcul scientifique et signaux" loading="lazy">
+            </button>
+            <h4>MATLAB : calcul scientifique et signaux</h4>
+            <p>Calcul scientifique et programmation MATLAB, avec affichage et tracé de signaux.</p>
+          </article>
+          <article class="cert-card">
+            <button type="button" class="cert-card__img" data-full="assets/images/cisco-packet-tracer.jpg" aria-label="Agrandir le certificat Cisco Packet Tracer">
+              <img src="assets/images/cisco-packet-tracer.jpg" alt="Certificat Cisco Packet Tracer" loading="lazy">
+            </button>
+            <h4>Cisco Packet Tracer</h4>
+            <p>Simulation et configuration de réseaux.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. COMPÉTENCES ============ -->
+    <section class="section" id="competences">
+      <h2 class="section__title">Compétences</h2>
+
+      <!-- Barres de progression : data-level = pourcentage (À AJUSTER honnêtement) -->
+      <div class="skills">
+        <div class="skill">
+          <div class="skill__head"><span>Administration Linux</span><span class="skill__value">85%</span></div>
+          <div class="skill__bar"><div class="skill__fill" data-level="85"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill__head"><span>Administration système</span><span class="skill__value">80%</span></div>
+          <div class="skill__bar"><div class="skill__fill" data-level="80"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill__head"><span>Administration réseau</span><span class="skill__value">80%</span></div>
+          <div class="skill__bar"><div class="skill__fill" data-level="80"></div></div>
+        </div>
+                <div class="skill">
+          <div class="skill__head"><span>Bases de données (SQL)</span><span class="skill__value">75%</span></div>
+          <div class="skill__bar"><div class="skill__fill" data-level="75"></div></div>
+        </div>
+      </div>
+
+      <!-- Bandeau défilant en boucle (le contenu est dupliqué pour une boucle sans coupure) -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Linux</span><span>Systèmes</span><span>Réseaux</span><span>SQL</span><span>Bases de données</span><span>Cisco Packet Tracer</span><span>MATLAB</span>
+          <span>Linux</span><span>Systèmes</span><span>Réseaux</span><span>SQL</span><span>Bases de données</span><span>Cisco Packet Tracer</span><span>MATLAB</span>
+        </div>
+      </div>
+    </section>
+
+        <!-- ============ 5. EXPÉRIENCES (BÉNÉVOLAT) ============ -->
+    <section class="section" id="experiences">
+      <h2 class="section__title">Expériences de bénévolat</h2>
+
+      <div class="exp-grid">
+        <article class="exp-card">
+          <h3>Administrateur du site web de l'ONG Dehmin</h3>
+          <p class="exp-card__meta">Bénévolat · Organisation non gouvernementale</p>
+          <p>J'administre et je gère le site internet de l'organisation, pour qu'il reste à jour et accessible à ses visiteurs.</p>
+        </article>
+
+        <article class="exp-card">
+          <h3>Administrateur du site web d'une entreprise e-commerce</h3>
+          <p class="exp-card__meta">Bénévolat · Commerce en ligne</p>
+          <p>J'administre et je gère le site internet d'une boutique en ligne, où la disponibilité du site compte pour les clients.</p>
+        </article>
+      </div>
+    </section>
+    <!-- ============ 6. PROJET PERSONNEL ============ -->
+    <section class="section project" id="projet">
+      <div class="project__heading">
+        <div>
+          <p class="project__eyebrow">PROJET WEB · MARKETPLACE AUTOMOBILE</p>
+          <h2 class="section__title">Auto Pieces Search</h2>
+        </div>
+        <span class="project__status"><span aria-hidden="true"></span> Projet réalisé · pas encore en ligne</span>
+      </div>
+
+      <div class="project__showcase">
+        <div class="project__visual" role="img" aria-label="Illustration de la recherche et des annonces Auto Pieces Search">
+          <div class="mock-window">
+            <div class="mock-window__top"><span></span><span></span><span></span><b>Auto Pieces Search</b></div>
+            <div class="mock-window__body">
+              <p class="mock-window__label">RECHERCHE DE PIÈCES</p>
+              <div class="mock-search"><span>⌕</span> Trouver une pièce pour votre véhicule <b>→</b></div>
+              <div class="mock-results">
+                <div class="mock-result"><span class="mock-result__icon">⚙</span><span><b>Pièces par véhicule</b><small>Marque, modèle, motorisation</small></span><i>›</i></div>
+                <div class="mock-result"><span class="mock-result__icon">⌂</span><span><b>Boutiques de proximité</b><small>Vendeurs et annonces</small></span><i>›</i></div>
+                <div class="mock-result"><span class="mock-result__icon">♧</span><span><b>Alertes de recherche</b><small>Une notification quand une pièce apparaît</small></span><i>›</i></div>
+              </div>
+              <div class="mock-window__footer"><span>CONÇU POUR SIMPLIFIER LA RECHERCHE</span><span class="mock-live-dot"></span></div>
+            </div>
+          </div>
+          <span class="project__orbit project__orbit--one" aria-hidden="true"></span>
+          <span class="project__orbit project__orbit--two" aria-hidden="true"></span>
+        </div>
+
+        <div class="project__summary">
+          <p class="project__badge">Conçu et développé de bout en bout</p>
+          <h3>La bonne pièce, auprès du bon vendeur.</h3>
+          <p>Auto Pieces Search est un site de mise en relation entre les personnes qui recherchent des pièces automobiles et les vendeurs qui les proposent. Le projet a été pensé pour le marché ivoirien et facilite la recherche par véhicule, catégorie et localisation.</p>
+          <p class="project__note"><strong>Le site n’est pas encore mis en ligne.</strong> Pour en savoir plus ou demander une présentation, contacte-moi directement.</p>
+          <a href="mailto:sibsamuel112@gmail.com?subject=Informations%20sur%20Auto%20Pieces%20Search&amp;body=Bonjour%20Samuel%2C%0AJe%20souhaite%20en%20savoir%20plus%20sur%20ton%20projet%20Auto%20Pieces%20Search." class="btn btn--primary project__contact">Me contacter au sujet du projet <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="project__details">
+        <article class="project__box">
+          <span class="project__number">01</span>
+          <h4>Le besoin</h4>
+          <p>Rendre les pièces automobiles plus faciles à trouver et aider les vendeurs à présenter leur stock en ligne.</p>
+        </article>
+        <article class="project__box">
+          <span class="project__number">02</span>
+          <h4>Les fonctionnalités</h4>
+          <p>Recherche et filtres de compatibilité, annonces de vendeurs, boutiques, alertes e-mail et espace d’administration.</p>
+        </article>
+        <article class="project__box">
+          <span class="project__number">03</span>
+          <h4>Les technologies</h4>
+          <ul class="tags"><li>Django</li><li>Python</li><li>MariaDB</li><li>HTML &amp; CSS</li><li>JavaScript</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 7. CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="contact__panel">
+        <div class="contact__intro">
+          <p class="contact__eyebrow">CONTACT DIRECT</p>
+          <h2 class="section__title">Parlons de votre projet.</h2>
+          <p class="contact__lead">Une opportunité, une question sur mon parcours ou sur Auto Pieces Search ? Écris-moi directement, je te répondrai avec plaisir.</p>
+
+          <a href="mailto:sibsamuel112@gmail.com?subject=Contact%20depuis%20mon%20portfolio&amp;body=Bonjour%20Samuel%2C%0A%0AJe%20souhaite%20te%20contacter%20au%20sujet%20de..." class="contact__mail">
+            <span class="contact__mail-icon" aria-hidden="true">↗</span>
+            <span><small>Écris-moi à</small><strong>sibsamuel112@gmail.com</strong></span>
+          </a>
+          <p class="contact__availability"><span aria-hidden="true"></span> Disponible pour échanger sur de nouvelles opportunités</p>
+        </div>
+
+        <div class="contact__form-wrap">
+          <div class="contact__form-heading">
+            <span>OU PRÉPARE TON MESSAGE</span>
+            <p>Le bouton ouvrira ton application e-mail avec le message prêt à envoyer.</p>
+          </div>
+          <form class="contact__form" id="contactForm" novalidate>
+            <label for="name">Ton nom</label>
+            <input type="text" id="name" name="name" required autocomplete="name" placeholder="Ex. : Awa Koné">
+
+            <label for="email">Ton adresse e-mail</label>
+            <input type="email" id="email" name="email" required autocomplete="email" placeholder="nom@exemple.com">
+
+            <label for="message">Ton message</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Bonjour Samuel, je te contacte au sujet de…"></textarea>
+
+            <button type="submit" class="btn btn--primary">Ouvrir mon application e-mail <span aria-hidden="true">↗</span></button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ PIED DE PAGE ============ -->
+  <footer class="footer">
+        <p>&copy; 2026 SIB SIE SAMUEL — Portfolio</p>
+    <a href="#accueil" class="footer__top">Retour en haut</a>
+  </footer>
+  <!-- Fenêtre d'agrandissement des certificats -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Fermer l'image">&times;</button>
+    <img id="lightboxImg" alt="">
+  </div>
+</body>
+</html>
